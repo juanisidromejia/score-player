@@ -20,8 +20,7 @@
 .fretboard-string { stroke:#d7c7a9; stroke-width:1.2; opacity:.85; }
 .fretboard-string.is-active { stroke:#f2c94c; stroke-width:3; filter:drop-shadow(0 0 4px rgba(242,201,76,.8)); }
 .fretboard-active-dot { fill:#f2c94c; stroke:#fff2b3; stroke-width:1.5; filter:drop-shadow(0 0 5px rgba(242,201,76,.8)); }
-.fretboard-open-indicator { fill:#f2c94c; stroke:#fff2b3; stroke-width:1.5; filter:drop-shadow(0 0 4px rgba(242,201,76,.75)); }
 .virtual-fretboard-legend { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:.25rem; color:var(--muted); font-size:.65rem; }
 .virtual-fretboard-legend span { display:inline-flex; align-items:center; gap:.35rem; }
 .fretboard-legend-dot,.fretboard-legend-open { display:inline-block; width:9px; height:9px; border-radius:50%; background:#f2c94c; box-shadow:0 0 5px rgba(242,201,76,.6); }
-.fretboard-legend-open { width:7px; height:7px; border:2px solid #f2c94c; background:transparent; }
+.fretboard-legend-open { width:13px; height:2px; border-radius:2px; background:#f2c94c; }
