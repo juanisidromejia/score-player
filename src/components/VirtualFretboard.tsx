@@ -39,7 +39,6 @@ export function VirtualFretboard({ activePositions }: Props) {
                 <text x="28" y={y(number) + 4} className="fretboard-note-label">{note}</text>
                 <line x1={LEFT - 3} y1={y(number)} x2={RIGHT} y2={y(number)}
                   className={'fretboard-string' + (open ? ' is-active' : '')} />
-                {open && <circle cx={LEFT - 13} cy={y(number)} r="6" className="fretboard-open-indicator" />}
               </g>
             )
           })}
