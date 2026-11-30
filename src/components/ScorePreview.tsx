@@ -193,7 +193,7 @@ export function ScorePreview() {
           <span className="audio-time">{formatTime(midiProgress.current)} / {formatTime(midiProgress.total)}</span>
         </div>
       )}
-      <VirtualFretboard activePositions={activePositions} />
+      {melody.length > 0 && <VirtualFretboard activePositions={activePositions} />}
       <div ref={paperRef} className="score-preview-paper" aria-label="Partitura. Desliza para cambiar de partitura"
         onPointerDown={handlePointerDown} onPointerMove={handlePointerMove} onPointerUp={handlePointerUp}
         onPointerCancel={handlePointerCancel} />
