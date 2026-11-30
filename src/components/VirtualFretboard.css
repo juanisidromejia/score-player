@@ -1,0 +1,27 @@
+.virtual-fretboard {
+  margin: 0.9rem 0 1rem;
+  padding: 0.75rem 0.9rem 0.55rem;
+  border: 1px solid rgba(201, 162, 39, 0.22);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, rgba(42, 36, 29, 0.94), rgba(27, 23, 19, 0.96));
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+.virtual-fretboard-heading { display:flex; align-items:baseline; justify-content:space-between; gap:.75rem; margin-bottom:.35rem; }
+.virtual-fretboard-heading strong { color:var(--text); font-family:var(--font-display); font-size:1rem; font-weight:600; }
+.virtual-fretboard-heading span { color:var(--muted-2); font-family:var(--font-mono); font-size:.58rem; letter-spacing:.1em; text-transform:uppercase; }
+.virtual-fretboard-scroll { overflow-x:auto; overscroll-behavior-x:contain; }
+.virtual-fretboard svg { display:block; width:100%; min-width:320px; height:auto; overflow:visible; }
+.fretboard-wood { fill:#65472e; stroke:#9a7548; stroke-width:1.2; }
+.fretboard-nut { stroke:#eadfc7; stroke-width:5; }
+.fretboard-fret { stroke:#c8b99d; stroke-width:1.5; opacity:.88; }
+.fretboard-number,.fretboard-string-label,.fretboard-note-label { fill:var(--muted); font-family:var(--font-mono); font-size:9px; text-anchor:middle; }
+.fretboard-string-label { fill:var(--text); font-size:10px; font-weight:600; }
+.fretboard-note-label { fill:var(--muted-2); font-size:8px; }
+.fretboard-string { stroke:#d7c7a9; stroke-width:1.2; opacity:.85; }
+.fretboard-string.is-active { stroke:#f2c94c; stroke-width:3; filter:drop-shadow(0 0 4px rgba(242,201,76,.8)); }
+.fretboard-active-dot { fill:#f2c94c; stroke:#fff2b3; stroke-width:1.5; filter:drop-shadow(0 0 5px rgba(242,201,76,.8)); }
+.fretboard-open-indicator { fill:#f2c94c; stroke:#fff2b3; stroke-width:1.5; filter:drop-shadow(0 0 4px rgba(242,201,76,.75)); }
+.virtual-fretboard-legend { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:.25rem; color:var(--muted); font-size:.65rem; }
+.virtual-fretboard-legend span { display:inline-flex; align-items:center; gap:.35rem; }
+.fretboard-legend-dot,.fretboard-legend-open { display:inline-block; width:9px; height:9px; border-radius:50%; background:#f2c94c; box-shadow:0 0 5px rgba(242,201,76,.6); }
+.fretboard-legend-open { width:7px; height:7px; border:2px solid #f2c94c; background:transparent; }
