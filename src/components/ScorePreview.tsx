@@ -153,7 +153,7 @@ export function ScorePreview() {
           .filter((event) => absoluteTime >= event.time && absoluteTime < event.time + event.duration)
           .map((event) => event.guitarPosition)
           .filter((position): position is GuitarPosition => position !== null)
-        const unique = new Map(positions.map((position) => [position.string + '-' + position.fret, position]))
+        const unique = new Map<string, GuitarPosition>(positions.map((position) => [position.string + '-' + position.fret, position] as const))
         setActivePositions(Array.from(unique.values()))
       },
     })
